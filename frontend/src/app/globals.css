@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Optional global styles */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0,0,0,0.25);
+  border-radius: 6px;
+}
+
+
+

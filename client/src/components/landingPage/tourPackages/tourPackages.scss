@@ -1,0 +1,174 @@
+:root {
+  --primary: #239753;   
+  --primary-dark: #1C7942;
+  --primary-light: #2DB564;
+  --white: #ffffff;
+  --primary-xlight: #4BBF7B; /* Extra light */
+  --primary-xxlight: #91E7AD;/* Super light */
+}
+.packages-section {
+  padding: 50px 8%;
+}
+
+ .section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    position: relative;
+    z-index: 1;
+
+    .section-title {
+      font-weight: 800;
+      font-size: 2.4rem;
+      color: var(--primary-dark);
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+}
+
+ .section-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    position: relative;
+    z-index: 1;
+    margin-top: 5%;
+
+    .section-title-honeymoon{
+      font-weight: 800;
+      font-size: 2.4rem;
+      color: var(--primary-dark);
+      margin-bottom: 16px;
+      margin-top:5%;
+      letter-spacing: 0.5px;
+    }
+}
+
+
+
+.section-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 30px;
+
+  &.honeymoon-text {
+    color: var(--primary);
+  }
+}
+
+.package-card {
+  margin-top: 5%;
+  display: flex;
+  flex-direction: row;
+  height: 260px;
+  width: 300px;
+  border-radius: 14px !important;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 10px 24px rgba(0, 0, 0, 0.12);
+  }
+}
+
+.honeymoon-card {
+  border: 1px solid var(--primary);
+}
+
+.package-image {
+  width: 40%;
+  height: 100%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.package-content {
+  width: 60%;
+  padding: 15px !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.package-title {
+  font-weight: 600 !important;
+  font-size: 1.1rem !important;
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.package-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+
+  li {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 3px 0;
+  }
+}
+
+.package-days {
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.package-btn {
+  background-color: var(--primary) !important;
+  color: #fff !important;
+  padding: 6px 16px !important;
+  border-radius: 8px !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;
+  width: 90%;
+
+  &:hover {
+    background-color: var(--primary-dark) !important;
+  }
+
+  &.honeymoon-btn {
+    background-color: var(--primary) !important;
+
+    &:hover {
+      background-color: var(--primary-dark) !important;
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .package-card {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .package-image {
+    width: 100%;
+    height: 180px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .package-content {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,188 @@
+:root {
+  --primary: #239753;   
+  --primary-dark: #1C7942;
+  --primary-light: #2DB564;
+  --white: #ffffff;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: calc(90vh - 80px);
+  overflow: hidden;
+  margin-top: 7%;
+}
+
+/* Background Slider */
+.hero-bg-slider,
+.hero-slide {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Dark overlay */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+/* Content Styling */
+.hero-content {
+  height: 70%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+  color: #fff;
+  max-width: 800px;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.hero-title {
+  font-weight: 900 !important;
+  font-size: 3.5rem !important;
+  color: #fff !important;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-title span {
+  color: var(--primary);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #ddd;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  background-color: var(--primary) !important;
+  color: #fff !important;
+  padding: 12px 26px !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease;
+}
+
+.hero-btn-outline {
+  border: 2px solid var(--primary) !important;
+  color: var(--white) !important;
+  padding: 12px 26px !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease;
+}
+
+/* Arrows */
+.hero-arrow {
+  position: absolute !important;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 4;
+  background: rgba(0, 0, 0, 0.5) !important;
+  color: #fff !important;
+  padding: 10px !important;
+  border-radius: 50% !important;
+  transition: all 0.3s ease;
+}
+
+.hero-arrow.prev { left: 20px; }
+.hero-arrow.next { right: 20px; }
+
+/* Slick Dots */
+.slick-dots {
+  bottom: 20px;
+  z-index: 3;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #fff;
+  opacity: 0.8;
+}
+
+.slick-dots li.slick-active button:before {
+  color: var(--primary);
+}
+
+
+
+/* =====================================================
+   RESPONSIVE - BEAUTIFUL LOOK <700px
+===================================================== */
+@media (max-width: 700px) {
+  .hero-content {
+    max-width: 95%;
+    padding: 0 10px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem !important;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+    margin-bottom: 18px;
+  }
+
+  /* Buttons shrink responsibly */
+  .hero-btn,
+  .hero-btn-outline {
+    padding: 10px 22px !important;
+    font-size: 0.95rem !important;
+  }
+
+  /* Arrows closer for small screens */
+  .hero-arrow.prev { left: 10px; }
+  .hero-arrow.next { right: 10px; }
+
+  /* Dots closer to bottom */
+  .slick-dots {
+    bottom: 12px;
+  }
+}
+
+/* ===== Ultra-small screens (<400px) ===== */
+@media (max-width: 400px) {
+  .hero-title {
+    font-size: 1.8rem !important;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .hero-btn,
+  .hero-btn-outline {
+    padding: 8px 18px !important;
+    font-size: 0.85rem !important;
+  }
+}

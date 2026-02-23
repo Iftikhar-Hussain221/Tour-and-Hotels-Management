@@ -1,0 +1,106 @@
+:root {
+  --primary: #239753;
+  --primary-dark: #1c7942;
+  --white: #ffffff;
+}
+
+.contactus-page {
+  background-color: #f8f9fa;
+  padding: 60px 80px;
+  margin-top: 5%;
+
+  .section-title {
+    text-align: center;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .section-subtitle {
+    text-align: center !important;
+    color: #555;
+    margin-bottom: 40px;
+  }
+
+  .contactus-grid {
+    align-items: flex-start;
+  }
+
+  /* LEFT SIDE - FORM */
+  .contact-form {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+    .form-title {
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 25px;
+      text-align: left;
+    }
+
+    .submit-btn {
+      background-color: var(--primary);
+      color: var(--white);
+      font-weight: 600;
+      padding: 10px 24px;
+      border-radius: 10px;
+      margin-top: 10px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background-color: var(--primary-dark);
+        transform: translateY(-2px);
+      }
+    }
+  }
+
+  /* RIGHT SIDE - INFO */
+  .contact-info {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+
+    .info-title {
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      color: #333;
+      font-size: 1rem;
+
+      .info-icon {
+        color: var(--primary);
+        font-size: 1.3rem;
+      }
+    }
+
+    .map-container {
+      margin-top: 25px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+  }
+
+  @media (max-width: 900px) {
+    padding: 40px 20px;
+
+    .contactus-grid {
+      flex-direction: column;
+    }
+
+    .contact-form,
+    .contact-info {
+      width: 100%;
+    }
+  }
+}
